@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>粟可 | 个人主页</title>
+<meta name="description" content="粟可的个人主页"/>
+<meta name="keywords" content="粟可,前端开发,AI应用,无障碍设计,长沙师范学院"/>
+<meta property="og:title" content="粟可 | 个人主页"/>
+<meta 属性="og:描述" 内容="美术学专业·前端开发·AI应用开发者"/>
+<链接 关系="图标"  href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'></text></svg>"/>
+<样式>
+:root{--bg:#f5f5f0;--panel:#fff;--text:#1d1d1d;--muted:#565656;--line:#ddd;--accent:#274f7a;--accent-soft:#f4f8fc;--shadow:0 8px 24px rgba(0,0,0,.04)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+主体{ margin :0;字体族:-apple-system,"Segoe UI","Noto Sans SC",无衬线字体;颜色:变量(--文本);背景:变量(--背景)}
+a{颜色:继承}
+.页面壳{宽度:最小值(1080像素,计算(100% - 32像素));外边距:20像素 自动 48像素}
+.英雄,.章节{背景:变量(--面板);边框:1像素 实线 变量(--线条);圆角:6像素;盒阴影:变量(--阴影)}
+.英雄{内边距:26像素 28像素}
+.顶部栏{显示方式:弹性布局;justify-content:居间分布;align-items:居中;间距:16像素;底部外边距:28像素}
+.品牌,.眉毛,.时间线元数据,.新闻日期,.栏目标题 h2,h1,h3{字体系列:-apple-system,"Segoe UI",无衬线字体}
+.品牌{字体大小:1rem;颜色:变量(--柔和)}
+.顶级链接{显示:弹性布局;换行:换行;间距:18像素}
+.top-link{color:var(--accent);text-decoration:none;transition:opacity .2s}
+.top-link:hover{opacity:.7}
+.hero-grid{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start}
+.profile-card{padding-right:28px;border-right:1px solid var(--line)}
+.avatar-placeholder{display:flex;align-items:center;justify-content:center;width:156px;height:156px;border-radius:4px;margin-bottom:18px;border:1px solid var(--line);background:var(--accent-soft);color:var(--accent);font-size:3rem;font-weight:700;transition:transform .3s}
+.avatar-placeholder:hover{transform:scale(1.05)}
+h1{margin:0 0 10px;font-size:2rem;line-height:1.1}
+.profile-title,.profile-subtitle,.section-text,.lead,.timeline-content p,.list-main p,.plain-list,.profile-meta{color:var(--muted);line-height:1.8}
+.profile-title,.profile-subtitle{margin:0 0 6px;font-size:.98rem}
+.profile-meta{margin:18px 0 0;padding-left:18px}
+.eyebrow{margin:0 0 12px;color:var(--accent);font-size:1rem;letter-spacing:.04em}
+.lead{margin:0 0 14px}
+.hero-note{margin-top:18px;padding:12px 14px;border-left:3px solid var(--accent);background:var(--accent-soft);color:var(--muted);line-height:1.7}
+.main-layout{display:grid;gap:16px;margin-top:16px}
+.section{padding:24px 28px}
+.section-heading{margin-bottom:14px}
+.section-heading h2{margin:0;font-size:1.6rem}
+.section-body{display:grid;gap:12px}
+.list-item,.timeline-item{display:grid;grid-template-columns:1fr auto;gap:18px;padding:14px 0;border-top:1px solid var(--line)}
+.list-item:first-child,.timeline-item:first-child{border-top:0;padding-top:0}
+.list-main h3,.timeline-content h3{margin:0 0 6px;font-size:1.08rem}
+.list-main p,.timeline-role{margin:0}
+.list-side{color:var(--muted);white-space:nowrap}
+.timeline{display:grid}
+.timeline-meta{color:var(--muted);font-size:.9rem;width:170px;padding-top:4px}
+.timeline-content p{margin:6px 0 0}
+.news-list,.plain-list,.skill-list{margin:0}
+.news-list{display:grid;gap:10px;padding:0;list-style:none}
+.news-list li{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:8px 0;border-top:1px solid var(--line)}
+.news-list li:first-child{border-top:0;padding-top:0}
+.news-date{color:var(--accent);font-size:.92rem}
+.plain-list{padding-left:20px}
+.compact{margin-top:0}
+.tech-tag{display:inline-block;background:var(--accent-soft);color:var(--accent);padding:3px 10px;border-radius:4px;font-size:.82rem;margin:6px 4px 2px 0;font-weight:500;transition:background .2s}
+.tech-tag:hover{background:var(--accent);color:#fff}
+@media(max-width:900px){.hero-grid,.list-item,.timeline-item,.news-list li{grid-template-columns:1fr}.profile-card{padding-right:0;padding-bottom:20px;border-right:0;border-bottom:1px solid var(--line)}.topbar{flex-direction:column;align-items:flex-start}.timeline-meta{width:auto;padding-top:0}}
+@media(max-width:640px){.page-shell{width:min(100% - 20px,1080px);margin:10px auto 28px}.hero,.section{padding:20px}h1{font-size:1.72rem}.section-heading h2{font-size:1.4rem}}
+</style>
+</head>
+<body>
+<div class="page-shell">
+<header class="hero">
+<nav class="topbar">
+<div class="brand">Homepage</div>
+<div class="top-links">
+<a class="top-link" href="#about">About</a>
+<a class="top-link" href="#news">News</a>
+<a class="top-link" href="#education">Education</a>
+<a class="top-link" href="#experience">Experience</a>
+<a class="top-link" href="#skills">Skills</a>
+<a class="top-link" href="#awards">Awards</a>
+<a class="top-link" href="#interests">Interests</a>
+<a class="top-link" href="#contact">Contact</a>
+</div>
+</nav>
+<section class="hero-grid">
+<aside class="profile-card">
+<div class="avatar-placeholder">粟</div>
+<h1>粟可</h1>
+<p class="profile-title">Undergraduate in Fine Arts</p>
+<p class="profile-subtitle">Frontend Dev · AI App · Accessible Design</p>
+<ul class="profile-meta">
+<li><strong>School:</strong> Changsha Normal University</li>
+<li><strong>Major:</strong> 美术学</li>
+<li><strong>Status:</strong> 2025 - Present</li>
+</ul>
+</aside>
+<div class="hero-copy">
+<p class="eyebrow">Biography</p>
+<p class="lead">我目前就读于长沙师范学院美术学专业，持续关注前端开发、AI应用开发与无障碍设计。相比单纯的技术熟练度，我更在意从创意构思、交互设计到最终呈现的完整产品过程，也希望逐步建立更系统的线上个人展示页面。</p>
+<p class="lead">目前的主要积累来自B站自学、独立项目实践与校园活动，方向集中在前端交互、RAG知识库构建以及科技向善的产品设计探索。</p>
+<div class="hero-note">美术训练让我对"美"有敏感度，开发实践让我有把想法变成产品的能力。我相信技术不该是冷冰冰的代码，而应该是有温度的工具。</div>
+</div>
+</section>
+</header>
+<main class="main-layout">
+<section class="section" id="about">
+<div class="section-heading"><h2>About Me</h2></div>
+<div class="section-body">
+<p class="section-text">我的兴趣主要集中在三个方向：一是前端交互与无障碍设计，二是AI Agent与RAG知识库应用，三是AI工具参与下的内容生产。我希望把这些方向从零散技能逐步整理成完整方法，最终沉淀为更有辨识度的个人作品与项目。</p>
+<p class="section-text">目前我正在把自学阶段积累的开发、设计和活动经验转化为更清晰的案例表达方式，为后续的作品集建设和公开展示打基础。</p>
+</div>
+</节>
+<section class="section" id="news">
+<div class="section-heading"><h2>News</h2></div>
+<ul class="news-list">
+<li><span class="news-date">2025</span><span>老年用药提醒应用迭代至V3.0，新增库存管理、语音输入、健康课程追踪等模块。</span></li>
+<li><span class="news-date">2025</span><span>李白AI Agent项目进展显著：诗歌知识库扩展至85首，引入唐朝百科作为第二RAG知识源。</span></li>
+<li><span class="news-date">2025</span><span>在"笔绘中国红，情寄山河美"绘画活动中获一等奖。</span></li>
+<li><span class="news-date">2025</span><span>在"悦动校园，绳彩飞扬"跳绳比赛个人赛中获二等奖。</span></li>
+<li><span class="news-date">2025</span><span>在"新生视角：初遇长师"摄影比赛中，作品《遇见》获二等奖。</span></li>
+<li><span class="news-date">2025</span><span>启动《废柴仙帝》AI漫剧后期合成，5个场景视频已生成。</span></li>
+<li><span class="news-date">2025</span><span>每日美术知识自动推送项目上线运行，内容同步至Obsidian与IMA知识库。</span></li>
+</ul>
+</节>
+<section class="section" id="education">
+<div class="section-heading"><h2>Education</h2></div>
+<article class="list-item">
+<div class="list-main"><h3>Changsha Normal University</h3><p>美术学（本科）</p></div>
+<div class="list-side">2025.09 - Present</div>
+</article>
+<p class="section-text compact">主修素描、色彩、构成基础、美术史、名画鉴赏、设计基础等课程。通过B站自学前端开发技术，独立完成多个全栈项目，涵盖无障碍设计、RAG知识库与AI Agent方向。</p>
+</section>
+<section class="section" id="experience">
+<div class="section-heading"><h2>Experience</h2></div>
+<div class="timeline">
+<article class="timeline-item">
+<div class="timeline-meta">2025至今</div>
+<div class="timeline-content">
+<h3>老年用药提醒应用</h3>
+<p class="timeline-role">独立开发者</p>
+<p>面向老年人群体的健康管理Web应用，关注老年人数字鸿沟问题。支持多药品用药管理、语音播报与语音输入、无障碍设计（大字体/高对比度/简洁交互，符合WCAG 2.1标准），同时内置数据可视化、健康课程追踪与药品库存预警模块。从V1.0→V2.0→V3.0持续迭代。</p>
+<div><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Web Speech API</span><span class="tech-tag">LocalStorage</span><span class="tech-tag">WCAG 2.1</span></div>
+</div>
+</文章>
+<article class="timeline-item">
+<div class="timeline-meta">2025</div>
+<div class="timeline-content">
+<h3>李白 AI Agent</h3>
+<p class="timeline-role">独立开发者 · RAG + Flask + 古风前端</p>
+<p>基于RAG检索增强生成的AI对话系统，以"李白"为人格，提供诗词创作与古风对话体验。收录85首李白诗词支持语义检索，调用LLM API生成原创诗词，构建20话题聊天系统，引入唐朝百科7大分类作为第二知识源。结合美术专业背景打造沉浸式古风交互界面。</p>
+<div><span class="tech-tag">Python</span><span class="tech-tag">Flask</span><span class="tech-tag">RAG</span><span class="tech-tag">向量检索</span><span class="tech-tag">LLM API</span><span class="tech-tag">古风UI</span></div>
+</div>
+</文章>
+<article class="timeline-item">
+<div class="timeline-meta">2025</div>
+<div class="timeline-content">
+<h3>《废柴仙帝》AI漫剧</h3>
+<p class="timeline-role">独立项目 · AI辅助创作</p>
+<p>利用AI工具辅助生成漫剧内容，已完成5个场景的视频素材生成。当前进行后期合成：转场特效设计、字幕排版、BGM配乐整合。</p>
+<div><span class="tech-tag">AI视频生成</span><span class="tech-tag">后期合成</span><span class="tech-tag">BGM配乐</span><span class="tech-tag">字幕排版</span></div>
+</div>
+</文章>
+<article class="timeline-item">
+<div class="timeline-meta">2025</div>
+<div class="timeline-content">
+<h3>每日美术知识自动推送</h3>
+<p class="timeline-role">Python自动化</p>
+<p>定时抓取/生成美术知识内容，自动推送并同步至Obsidian个人知识库与IMA知识库，已续期IMA API保障服务持续运行。</p>
+<div><span class="tech-tag">Python</span><span class="tech-tag">自动化脚本</span><span class="tech-tag">Obsidian</span><span class="tech-tag">IMA API</span></div>
+</div>
+</文章>
+<article class="timeline-item">
+<div class="timeline-meta">2025</div>
+<div class="timeline-content">
+<h3>CET-A 词汇每日推送</h3>
+<p class="timeline-role">Python自动化</p>
+<p>每日自动推送CET-A词汇，支持复习提醒，结合自动化脚本实现零手动操作。</p>
+<div><span class="tech-tag">Python</span><span class="tech-tag">自动化</span></div>
+</div>
+</文章>
+</div>
+</节>
+<section class="section" id="skills">
+<div class="section-heading"><h2>Skills</h2></div>
+<div class="skill-list">
+<article class="list-item"><div class="list-main"><h3>前端开发</h3><p>熟练使用 HTML5、CSS3、JavaScript，具备响应式布局与无障碍开发（WCAG 2.1）基础，集成 Web Speech API 实现语音交互。</p></div></article>
+<article class="list-item"><div class="list-main"><h3>后端&amp;AI</h3><p>熟悉 Python、Flask，持续探索 RAG检索增强生成、LLM
